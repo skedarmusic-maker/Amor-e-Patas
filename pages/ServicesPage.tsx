@@ -183,9 +183,12 @@ const ServicesPage: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-2xl font-bold mb-4">Assinaturas e Pacotes</h4>
-                  <p className="text-gray-400 leading-relaxed">
-                    Economize e garanta a agenda do seu pet com nossos <strong>pacotes de banho mensal ou anual</strong>. Prioridade no agendamento e descontos exclusivos.
+                  <p className="text-gray-400 leading-relaxed mb-4">
+                    Economize até <strong>23%</strong> e garanta a agenda do seu pet com nossos <strong>pacotes de banho mensal ou anual</strong>. Prioridade no agendamento, rotina sem nós e descontos exclusivos.
                   </p>
+                  <Link to="/blog/pacote-banho-e-tosa-vale-a-pena" className="text-primary font-bold text-sm flex items-center gap-1 hover:underline">
+                    Entenda por que o pacote vale a pena <span className="text-lg">→</span>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -214,6 +217,68 @@ const ServicesPage: React.FC = () => {
       </section>
 
 
+
+      {/* 7. Atendimento Especializado por Raça */}
+      <section className="py-20 bg-accent/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <span className="text-primary font-bold uppercase tracking-widest text-sm">Protocolos Exclusivos</span>
+            <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2 mb-4">
+              Atendimento Especializado por Raça em Uberlândia
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Confira os detalhes do nosso manejo técnico para as raças que mais atendemos no Alto Umuarama.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <Link
+              to="/banho-e-tosa-spitz-alemao-uberlandia"
+              className="bg-white p-8 rounded-[2.5rem] border border-pink-100 shadow-sm hover:shadow-xl transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
+                  Spitz Alemão
+                </h3>
+                <p className="text-gray-500 text-sm leading-relaxed mb-6">
+                  Tosa 100% na tesoura (Trimming), cardagem segura de subpelo e prevenção contra alopecia pós-tosa.
+                </p>
+              </div>
+              <span className="text-primary font-bold text-sm">Conhecer protocolo Spitz →</span>
+            </Link>
+
+            <Link
+              to="/banho-e-tosa-shih-tzu-uberlandia"
+              className="bg-white p-8 rounded-[2.5rem] border border-pink-100 shadow-sm hover:shadow-xl transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
+                  Shih-Tzu
+                </h3>
+                <p className="text-gray-500 text-sm leading-relaxed mb-6">
+                  Tosa Bebê, hidratação profunda, desembolo humanizado sem dor e cuidados com lágrima ácida.
+                </p>
+              </div>
+              <span className="text-primary font-bold text-sm">Conhecer protocolo Shih-Tzu →</span>
+            </Link>
+
+            <Link
+              to="/banho-e-tosa-poodle-uberlandia"
+              className="bg-white p-8 rounded-[2.5rem] border border-pink-100 shadow-sm hover:shadow-xl transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
+                  Poodle
+                </h3>
+                <p className="text-gray-500 text-sm leading-relaxed mb-6">
+                  Secagem escovada para cachos uniformes, Tosa Teddy Bear na tesoura e higiene auricular.
+                </p>
+              </div>
+              <span className="text-primary font-bold text-sm">Conhecer protocolo Poodle →</span>
+            </Link>
+          </div>
+        </div>
+      </section>
 
       {/* 8. Rodapé SEO Local */}
       <section className="py-20 bg-white border-t border-gray-100">

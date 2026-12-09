@@ -1,5 +1,6 @@
 import React from 'react';
-import { Bath, Scissors, Dog, Sparkles, Calendar, Heart, ShieldAlert, ShoppingBag, Check, Ruler } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Bath, Scissors, Dog, Sparkles, Calendar, Heart, ShieldAlert, ShoppingBag, Check, Ruler, ArrowRight } from 'lucide-react';
 
 const HomeServicesDetailed: React.FC = () => {
   return (
@@ -86,10 +87,16 @@ const HomeServicesDetailed: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 text-xl">Planos de Assinatura</h4>
-                  <div className="flex gap-3 mt-2">
+                  <div className="flex flex-wrap gap-2 mt-2 mb-2">
                     <span className="bg-white text-primary text-xs font-bold px-3 py-1 rounded-full border border-pink-200">PACOTE MENSAL</span>
                     <span className="bg-white text-primary text-xs font-bold px-3 py-1 rounded-full border border-pink-200">PACOTE ANUAL</span>
                   </div>
+                  <Link
+                    to="/blog/pacote-banho-e-tosa-vale-a-pena"
+                    className="inline-flex items-center gap-1 text-primary font-bold text-xs hover:underline"
+                  >
+                    Descubra como economizar até 23% no pacote <ArrowRight size={13} />
+                  </Link>
                 </div>
               </div>
 
@@ -103,6 +110,71 @@ const HomeServicesDetailed: React.FC = () => {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* Dobra 2.5: Especialistas em Raças Específicas em Uberlândia */}
+        <div className="mb-24 bg-accent/40 rounded-[3rem] p-8 md:p-12 border border-pink-100">
+          <div className="text-center mb-10">
+            <span className="text-primary font-bold uppercase tracking-wider text-xs">Atendimento Personalizado</span>
+            <h3 className="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">
+              Especialistas em <span className="text-primary">Raças Específicas</span> em Uberlândia
+            </h3>
+            <p className="text-gray-600 text-sm md:text-base mt-2 max-w-2xl mx-auto">
+              Cada pelagem pede uma técnica diferente de banho, secagem e tosa. Conheça nossos protocolos dedicados:
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            <Link
+              to="/banho-e-tosa-spitz-alemao-uberlandia"
+              className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <h4 className="text-xl font-extrabold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                  Spitz Alemão
+                </h4>
+                <p className="text-gray-500 text-sm leading-relaxed mb-4">
+                  Tosa 100% artesanal na tesoura, cardagem de subpelo e proteção contra alopecia pós-tosa.
+                </p>
+              </div>
+              <span className="text-primary font-bold text-sm inline-flex items-center gap-1.5">
+                Ver cuidados para Spitz <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
+              </span>
+            </Link>
+
+            <Link
+              to="/banho-e-tosa-shih-tzu-uberlandia"
+              className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <h4 className="text-xl font-extrabold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                  Shih-Tzu
+                </h4>
+                <p className="text-gray-500 text-sm leading-relaxed mb-4">
+                  Tosa Bebê, desembolo humanizado sem dor, hidratação intensa e penteados delicados.
+                </p>
+              </div>
+              <span className="text-primary font-bold text-sm inline-flex items-center gap-1.5">
+                Ver cuidados para Shih-Tzu <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
+              </span>
+            </Link>
+
+            <Link
+              to="/banho-e-tosa-poodle-uberlandia"
+              className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group flex flex-col justify-between"
+            >
+              <div>
+                <h4 className="text-xl font-extrabold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                  Poodle
+                </h4>
+                <p className="text-gray-500 text-sm leading-relaxed mb-4">
+                  Secagem escovada (fluff dry), estilo Teddy Bear ou Tosa Bebê na tesoura e limpeza auricular.
+                </p>
+              </div>
+              <span className="text-primary font-bold text-sm inline-flex items-center gap-1.5">
+                Ver cuidados para Poodle <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
+              </span>
+            </Link>
           </div>
         </div>
 

@@ -1,9 +1,20 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpen, Calendar, Clock, ArrowRight, Scissors, Dog } from 'lucide-react';
+import { BookOpen, Calendar, Clock, ArrowRight, Scissors, Dog, Percent } from 'lucide-react';
 
 const HomeBlogSection: React.FC = () => {
   const featuredPosts = [
+    {
+      id: 3,
+      title: "O Nosso Pacote de Banho e Tosa: Vale a Pena para o Seu Cachorro?",
+      excerpt: "Economize até 23%, evite gastos extras com desembolo e proporcione uma rotina sem estresse com horários programados para o seu melhor amigo.",
+      image: "/images/blog/pacote-banho-e-tosa-shih-tzu.jpg",
+      category: "Pacotes & Economia",
+      date: "08 de Dezembro de 2026",
+      readTime: "Leitura de 5 min",
+      slug: "/blog/pacote-banho-e-tosa-vale-a-pena",
+      icon: <Percent size={18} />
+    },
     {
       id: 1,
       title: "Tosa no Spitz Alemão: Por Que Usar Apenas Tesoura? Mitos, Subpelo e Cuidados em Uberlândia",
@@ -56,7 +67,7 @@ const HomeBlogSection: React.FC = () => {
         </div>
 
         {/* Cards de Artigos em Destaque */}
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {featuredPosts.map((post) => (
             <article
               key={post.id}

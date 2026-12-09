@@ -6,6 +6,16 @@ import SEO from '../components/SEO';
 const BlogPage: React.FC = () => {
   const posts = [
     {
+      id: 3,
+      title: "O Nosso Pacote de Banho e Tosa: Vale a Pena para o Seu Cachorro?",
+      excerpt: "Descubra como economizar até 23% com nosso pacote mensal ou anual em Uberlândia, evitar gastos com desembolo e garantir praticidade, saúde e conforto para o seu pet.",
+      image: "/images/blog/pacote-banho-e-tosa-shih-tzu.jpg",
+      category: "Pacotes & Economia",
+      date: "08 de Dezembro de 2026",
+      readTime: "Leitura de 5 min",
+      slug: "/blog/pacote-banho-e-tosa-vale-a-pena"
+    },
+    {
       id: 2,
       title: "Tosa no Spitz Alemão: Por Que Usar Apenas Tesoura? Mitos, Subpelo e Cuidados em Uberlândia",
       excerpt: "Descubra por que a tosa na máquina pode causar Alopecia Pós-Tosa no Spitz Alemão (Lulu da Pomerânia) e entenda os benefícios da tosa na tesoura padrão da raça em Uberlândia!",

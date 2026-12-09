@@ -22,6 +22,10 @@ import PetShopNossaSenhoraDasGracasUberlandia from './pages/PetShopNossaSenhoraD
 import BlogPage from './pages/BlogPage';
 import CaesGrandePorte from './pages/blog/CaesGrandePorte';
 import SpitzAlemaoTosa from './pages/blog/SpitzAlemaoTosa';
+import PacoteBanhoTosaValeAPena from './pages/blog/PacoteBanhoTosaValeAPena';
+import BanhoTosaSpitzAlemaoUberlandia from './pages/BanhoTosaSpitzAlemaoUberlandia';
+import BanhoTosaShihTzuUberlandia from './pages/BanhoTosaShihTzuUberlandia';
+import BanhoTosaPoodleUberlandia from './pages/BanhoTosaPoodleUberlandia';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 
 import CanonicalUrl from './components/CanonicalUrl';
@@ -56,6 +60,10 @@ const App: React.FC = () => {
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/caes-de-grande-porte" element={<CaesGrandePorte />} />
             <Route path="/blog/tosa-spitz-alemao-tesoura-subpelo" element={<SpitzAlemaoTosa />} />
+            <Route path="/blog/pacote-banho-e-tosa-vale-a-pena" element={<PacoteBanhoTosaValeAPena />} />
+            <Route path="/banho-e-tosa-spitz-alemao-uberlandia" element={<BanhoTosaSpitzAlemaoUberlandia />} />
+            <Route path="/banho-e-tosa-shih-tzu-uberlandia" element={<BanhoTosaShihTzuUberlandia />} />
+            <Route path="/banho-e-tosa-poodle-uberlandia" element={<BanhoTosaPoodleUberlandia />} />
             <Route path="/politica-privacidade" element={<PrivacyPolicy />} />
             {/* Redirecionamentos de conveniência */}
             <Route path="/home" element={<Navigate to="/" replace />} />
